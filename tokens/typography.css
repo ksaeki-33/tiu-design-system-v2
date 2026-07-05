@@ -1,0 +1,17 @@
+:root {
+  --tiu-font-family: Inter, "Noto Sans JP", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --tiu-font-size-display: 40px;
+  --tiu-font-size-h1: 32px;
+  --tiu-font-size-h2: 24px;
+  --tiu-font-size-h3: 20px;
+  --tiu-font-size-body: 16px;
+  --tiu-font-size-small: 14px;
+  --tiu-font-size-caption: 12px;
+  --tiu-line-height-heading: 1.4;
+  --tiu-line-height-body: 1.7;
+  --tiu-font-weight-regular: 400;
+  --tiu-font-weight-medium: 500;
+  --tiu-font-weight-semibold: 600;
+  --tiu-font-weight-bold: 700;
+}
+

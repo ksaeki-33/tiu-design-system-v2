@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TIU Button Example</title>
+    <style>
+      :root {
+        --tiu-color-primary-blue: #0a3d91;
+        --tiu-color-deep-navy: #062b63;
+        --tiu-color-accent-gold: #c9a227;
+        --tiu-color-white: #ffffff;
+        --tiu-color-background: #f7f9fc;
+        --tiu-color-text: #1f2937;
+        --tiu-color-border: #d9e2ec;
+        --tiu-space-2: 16px;
+        --tiu-space-3: 24px;
+        --tiu-space-4: 32px;
+        --tiu-radius-md: 12px;
+        --tiu-font-family: Inter, "Noto Sans JP", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        --tiu-transition-duration: 200ms;
+        --tiu-transition-easing: ease-in-out;
+      }
+
+      body {
+        margin: 0;
+        background: var(--tiu-color-background);
+        color: var(--tiu-color-text);
+        font-family: var(--tiu-font-family);
+      }
+
+      main {
+        max-width: 880px;
+        margin: 0 auto;
+        padding: var(--tiu-space-4);
+      }
+
+      h1 {
+        margin: 0 0 var(--tiu-space-3);
+        color: var(--tiu-color-deep-navy);
+        font-size: 32px;
+        line-height: 1.4;
+      }
+
+      .button-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: var(--tiu-space-2);
+      }
+
+      .tiu-button {
+        min-height: 44px;
+        border: 1px solid transparent;
+        border-radius: var(--tiu-radius-md);
+        padding: 0 var(--tiu-space-3);
+        font: inherit;
+        font-weight: 600;
+        cursor: pointer;
+        transition: background-color var(--tiu-transition-duration) var(--tiu-transition-easing),
+          border-color var(--tiu-transition-duration) var(--tiu-transition-easing),
+          color var(--tiu-transition-duration) var(--tiu-transition-easing);
+      }
+
+      .tiu-button-primary {
+        background: var(--tiu-color-primary-blue);
+        color: var(--tiu-color-white);
+      }
+
+      .tiu-button-primary:hover {
+        background: var(--tiu-color-deep-navy);
+      }
+
+      .tiu-button-secondary {
+        background: var(--tiu-color-white);
+        border-color: var(--tiu-color-border);
+        color: var(--tiu-color-primary-blue);
+      }
+
+      .tiu-button-secondary:hover {
+        background: var(--tiu-color-background);
+      }
+
+      .tiu-button-accent {
+        background: var(--tiu-color-accent-gold);
+        color: var(--tiu-color-text);
+      }
+
+      .tiu-button-accent:hover {
+        background: #b38f20;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>TIU Button</h1>
+      <div class="button-row">
+        <button class="tiu-button tiu-button-primary">Primary Button</button>
+        <button class="tiu-button tiu-button-secondary">Secondary Button</button>
+        <button class="tiu-button tiu-button-accent">Accent Button</button>
+      </div>
+    </main>
+  </body>
+</html>
+

@@ -1,0 +1,10 @@
+:root {
+  --tiu-shadow-soft: 0 8px 24px rgba(6, 43, 99, 0.08);
+  --tiu-transition-duration: 200ms;
+  --tiu-transition-easing: ease-in-out;
+  --tiu-button-height: 44px;
+  --tiu-navbar-height: 64px;
+  --tiu-input-height: 44px;
+  --tiu-textfield-min-height: 120px;
+}
+
